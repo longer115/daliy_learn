@@ -11,8 +11,10 @@ int smallestMultiple(int n) {
 }
 
 int main() {
-    int n;
+    int n,y;
     cin >> n;
     cout << smallestMultiple(n) << endl;
+    y=n%2==0? n: 2*n;
+    cout << y << endl
     return 0;
 }
